@@ -4,14 +4,9 @@
 
 ## 入手方法
 
-[Releases](https://github.com/tsubuanpn/kyoutuutesuto-generator/releases) に安定版が掲載されたら、利用する環境に合わせて次のファイルを選んでください。初回公開まではダウンロードできません。
+[Releases](https://github.com/tsubuanpn/kyoutuutesuto-generator/releases) から安定版の `kyotsu-exam-generator.zip` と `SHA256SUMS` を取得してください。初回公開まではダウンロードできません。
 
-| 利用先 | ファイル |
-|---|---|
-| ChatGPT Work | `kyotsu-exam-generator.zip` を展開せずにスキルとして登録 |
-| PCのCodex | `kyotsu-installer.zip` を展開し、同梱の `INSTALL.md` に従って導入 |
-
-使用前に同じリリースの `SHA256SUMS` とZIPのSHA-256を照合してください。GitHubの自動生成ファイル「Source code」にはスキルが含まれません。
+ZIPのSHA-256が一覧の同名ファイルと一致することを確認し、ZIPを展開せずにChatGPT Workの「スキルを追加」から登録します。GitHubの自動生成ファイル「Source code」にはスキルが含まれません。
 
 ## 使い方
 
